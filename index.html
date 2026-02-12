@@ -143,6 +143,14 @@
                 padding: 10px;
                 text-align: center;
             }
+
+            /* Estilo para imagens responsivas */
+            picture img {
+                max-width: 100%;
+                height: auto;
+                display: block;
+                margin: 0 auto;
+            }
     </style>
 </head>
 <body>
@@ -169,66 +177,63 @@
                 . Ele conta que abriu o <a href="https://inkscape.org/release/inkscape-1.4.2/windows/64-bit/msi/dl/" target="_blank" rel="noopener noreferrer">Inkscape</a>
                 (software livre para vetorização de imagens) e criou sua própria versão do robô. O objetivo era apenas personificar o sistema apenas para a sua equipe, não existia nenhuma solicitação da empresa para a criação de um mascote.
             </p>
-            <img src="imagem/dan-droids.png" alt="">
+            
+            <!-- DAN-DROIDS - Imagem responsiva -->
+            <picture>
+                <source media="(max-width: 680px)" srcset="imagem/dan-droids-pq.png">
+                <source media="(max-width: 880px)" srcset="imagem/dan-droids.png">
+                <img src="imagem/dan-droids.png" alt="Primeiros mascotes do Android - Dandroids">
+            </picture>
+            
             <p>Essa primeira versão bizarra até foi batizada em homenagem ao seu criador: seria os <a href="https://www.google.com/search?client=opera-gx&hs=Dgo&sca_esv=01e84e26bfa42c3c&sxsrf=ANbL-n4rWEwWmcf11z2qHZSmKKe9Ljb21g:1770476145104&q=dandroids&source=lnms&fbs=ADc_l-acAb_3MMOAUx0zmbUpgBqRiigBgL2I_pgQa-94zvB054Dys3s2x_Qm_GJcU2DlSXgs4i471_5vbbrE24Q_ZqrCatB7YnmDqpjaDf_BPVQIpjf978k-6sXBMDIlmbTUDepN0rz_fyjIdZ0H5lY98CePJJpopoUX8eUW2M-HQQOsJheOzbxVBY0eljxvynY5mzvzOjVOmQMmFG-_Lj2mZ4YDmLw3oHWsEdDlwYTIa_ybJjVgC_w&sa=X&ved=2ahUKEwj3hdnN0ceSAxX2lZUCHRmiKdoQ0pQJegQIChAB&biw=2083&bih=1027&dpr=0.9" target="_blank" rel="noopener noreferrer">Dandroids.</a></p>
-            <h2>
-                <h2 class="cor"> UM NOVO MASCOTE</h2>
-                <p>A ideia de ter um mascote foi amadurecendo e a missão foi passada para uma profissional da área. A ilustradora Russa <strong>Irina Blok</strong>. também funcionária do Google, ficou com a missao de representar o pequeno robô de uma maneira mais agradável.</p>
-                <picture>
-                    <source media="(max-width: 620 )" srcset="irina-blok.png">
-                    <img src="imagem/irina-blok-pq.jpg" alt="">
-                
-                </picture>
-                <p>A ideia principal da Irina era representar tudo graficamente com poucos traços e de forma mais chapada. O desenho também deveria gerar identificação rápida com quem o olha. Surgiu então o <a href="https://www.google.com/search?client=opera-gx&hs=9ko&sca_esv=01e84e26bfa42c3c&sxsrf=ANbL-n7d3MbHzd1wpASkAvzXeBowWr18xg:1770476451913&udm=2&fbs=ADc_l-acAb_3MMOAUx0zmbUpgBqRiigBgL2I_pgQa-94zvB054Dys3s2x_Qm_GJcU2DlSXjiZk_2O2KlPuox12P9xwHqLLgha43_Fm7hqhNNykyn4Y692m_fm3CHtuUgynq-8fNXUNY_xCgdBkYXfMFYSYzWe1D2eGLytRjoy0xBBMHITfd6VsV4yZ29Roo8HiA32tg8ez4Gu-7juk-tbKDHKTJ6TkXiCQ&q=bugdroid&sa=X&ved=2ahUKEwiQmP_f0seSAxWIqZUCHbkAILEQtKgLegQIERAB&biw=2083&bih=1027&dpr=0.9" target="_blank" rel="noopener noreferrer">Bugdroid</a>, o novo mascote do Android.</p>
-                <img src="imagem/bugdroid.png" alt="">
-                <p>A principal inspiração para os traços do novo Bugdroid veio daqueles bonequinhos que ilustram portas de banheiro para indicar o gênero de cada porta. Conta a lenda que a artista estava criando em sua mesa no escritório do Google e olhou para o lado dos banheiros e a identificação foi imediata: simples, limpo, objetivo.</p>
-                <aside>
+            
+            <h2 class="cor"> UM NOVO MASCOTE</h2>
+            <p>A ideia de ter um mascote foi amadurecendo e a missão foi passada para uma profissional da área. A ilustradora Russa <strong>Irina Blok</strong>. também funcionária do Google, ficou com a missao de representar o pequeno robô de uma maneira mais agradável.</p>
+            
+            <!-- IRINA BLOK - Imagem responsiva -->
+            <picture>
+                <source media="(max-width: 620px)" srcset="imagem/irina-blok-pq.jpg">
+                <source media="(max-width: 1000px)" srcset="imagem/irina-blok.jpg">
+                <img src="imagem/irina-blok.jpg" alt="Irina Blok - criadora do Bugdroid">
+            </picture>
+            
+            <p>A ideia principal da Irina era representar tudo graficamente com poucos traços e de forma mais chapada. O desenho também deveria gerar identificação rápida com quem o olha. Surgiu então o <a href="https://www.google.com/search?client=opera-gx&hs=9ko&sca_esv=01e84e26bfa42c3c&sxsrf=ANbL-n7d3MbHzd1wpASkAvzXeBowWr18xg:1770476451913&udm=2&fbs=ADc_l-acAb_3MMOAUx0zmbUpgBqRiigBgL2I_pgQa-94zvB054Dys3s2x_Qm_GJcU2DlSXjiZk_2O2KlPuox12P9xwHqLLgha43_Fm7hqhNNykyn4Y692m_fm3CHtuUgynq-8fNXUNY_xCgdBkYXfMFYSYzWe1D2eGLytRjoy0xBBMHITfd6VsV4yZ29Roo8HiA32tg8ez4Gu-7juk-tbKDHKTJ6TkXiCQ&q=bugdroid&sa=X&ved=2ahUKEwiQmP_f0seSAxWIqZUCHbkAILEQtKgLegQIERAB&biw=2083&bih=1027&dpr=0.9" target="_blank" rel="noopener noreferrer">Bugdroid</a>, o novo mascote do Android.</p>
+            
+            <img src="imagem/bugdroid.png" alt="Bugdroid - mascote do Android">
+            
+            <p>A principal inspiração para os traços do novo Bugdroid veio daqueles bonequinhos que ilustram portas de banheiro para indicar o gênero de cada porta. Conta a lenda que a artista estava criando em sua mesa no escritório do Google e olhou para o lado dos banheiros e a identificação foi imediata: simples, limpo, objetivo.</p>
+            
+            <aside>
                 <div class="video">
                     <iframe width="560" height="315" src="https://www.youtube.com/embed/l2UDgpLz20M?si=QtvjvyRorQ3wbTsc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
-                </aside>
+            </aside>
 
-                <nav>
-
+            <nav>
                 <h1 class="titulo">
                     Quer aprender mais?
                 </h1>
                 <p>Outro assunto curioso em relação ao Android é que cada versão sempre foi nomeada em homenagem a um doce, em ordem alfabética a partir da versão 1.5 até a 9.0.</p>
                 <ul>
-
-                <li>1.5 - <abbr title="Bolo de pote">Cupcake</abbr></li>
-
-                <li>1.6 - <abbr title="Rosquinha">Donut</abbr></li> 
-
-                <li>3.0 - <abbr title="Bomba">Eclair</abbr></li> 
-
-                <li>2.2 - <abbr title="Iogurte Congelado">Froyo</abbr></li> 
-
-                <li>2.3 - <abbr title="Biscoito de gengibre">Gingerbread</abbr></li>
-
-                <li>3.0 - <abbr title="Favo de mel">Honeycomb</abbr></li>   
-
-                <li>4.0 - <abbr title="Sanduice de sorvete">Ice Cream Sandwich</abbr></li> 
-
-                <li>4.1 - <abbr title="Jujuba">Jely Bean</abbr></li>    
-
-                <li>4.4 - <abbr title="Kitkat">KitKat</abbr></li> 
-
-                <li>5.0 - <abbr title="Pirulito">Lolipop</abbr></li> 
-
-                <li>6.0 - <abbr title="Marshmallow">Marshmallow</abbr></li>
-
-                <li>7.0 - <abbr title="Torrone">Nougat</abbr></li> 
-
-                <li>8.0 - <abbr title="Oreo">Oreo</abbr> </li>
-
-                <li>9.0 - <abbr title="Torta">Pie</abbr></li>
-
-
+                    <li>1.5 - <abbr title="Bolo de pote">Cupcake</abbr></li>
+                    <li>1.6 - <abbr title="Rosquinha">Donut</abbr></li> 
+                    <li>3.0 - <abbr title="Bomba">Eclair</abbr></li> 
+                    <li>2.2 - <abbr title="Iogurte Congelado">Froyo</abbr></li> 
+                    <li>2.3 - <abbr title="Biscoito de gengibre">Gingerbread</abbr></li>
+                    <li>3.0 - <abbr title="Favo de mel">Honeycomb</abbr></li>   
+                    <li>4.0 - <abbr title="Sanduice de sorvete">Ice Cream Sandwich</abbr></li> 
+                    <li>4.1 - <abbr title="Jujuba">Jely Bean</abbr></li>    
+                    <li>4.4 - <abbr title="Kitkat">KitKat</abbr></li> 
+                    <li>5.0 - <abbr title="Pirulito">Lolipop</abbr></li> 
+                    <li>6.0 - <abbr title="Marshmallow">Marshmallow</abbr></li>
+                    <li>7.0 - <abbr title="Torrone">Nougat</abbr></li> 
+                    <li>8.0 - <abbr title="Oreo">Oreo</abbr> </li>
+                    <li>9.0 - <abbr title="Torta">Pie</abbr></li>
                 </ul>
-                </nav>
-                <p>Por hoje é isso!. Espero que tenha gostado do meu artigo escrito e com essas curiosidades sobre o <strong>Android</strong>e seu simpático mascote.
-                </p>
+            </nav>
+            
+            <p>Por hoje é isso!. Espero que tenha gostado do meu artigo escrito e com essas curiosidades sobre o <strong>Android</strong> e seu simpático mascote.</p>
+            
         </article>
         <footer>
             <p>Feito por Pedro.Volpão <br> Meu  <a href="https://github.com/Pedro777-web/HTML-CSS" target="_blank"  rel="noopener noreferrer">GitHub</a> </p>
